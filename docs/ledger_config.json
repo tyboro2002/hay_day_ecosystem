@@ -1,29 +1,39 @@
 {
-  "transferStrategy": "max_storage",
-  "daily_limit": 80,
-  "dailyUsed": 0,
+  "transferStrategy": "most",
+  "dailyUsed": 89,
   "activeFarmId": "f1",
   "groups": [
     {
       "id": "Silo",
       "name": "Silo Materials",
-      "image": "assets/storage/silo.png"
+      "image": "assets/storage/silo.png",
+      "countsTowardsLimit": true
     },
     {
       "id": "Barn",
       "name": "Barn Materials",
-      "image": "assets/storage/barn.png"
+      "image": "assets/storage/barn.png",
+      "countsTowardsLimit": true
     },
     {
       "id": "Land",
       "name": "Land Expansion",
-      "image": "assets/extra/plot_locked.png"
+      "image": "assets/extra/plot_locked.png",
+      "countsTowardsLimit": true
+    },
+    {
+      "id": "Tools",
+      "name": "Tools",
+      "image": "assets/items/axe.png",
+      "countsTowardsLimit": false
     },
     {
       "id": "Town",
       "name": "Town",
-      "image": "assets/extra/town_hall.png"
+      "image": "assets/extra/town_hall.png",
+      "countsTowardsLimit": true
     }
+
   ],
   "items": [
     {
@@ -153,6 +163,46 @@
       "image": "assets/items/brick.png",
       "price": 342,
       "min_level": 34
+    },
+    {
+      "id": "axe",
+      "name": "Axe",
+      "group": "Tools",
+      "image": "assets/items/axe.png",
+      "price": 36,
+      "min_level": 5
+    },
+    {
+      "id": "saw",
+      "name": "Saw",
+      "group": "Tools",
+      "image": "assets/items/saw.png",
+      "price": 54,
+      "min_level": 5
+    },
+    {
+      "id": "shovel",
+      "name": "Shovel",
+      "group": "Tools",
+      "image": "assets/items/shovel.png",
+      "price": 108,
+      "min_level": 5
+    },
+    {
+      "id": "tnt",
+      "name": "TNT",
+      "group": "Tools",
+      "image": "assets/items/tnt.png",
+      "price": 72,
+      "min_level": 5
+    },
+    {
+      "id": "dynamite",
+      "name": "Dynamite",
+      "group": "Tools",
+      "image": "assets/items/dynamite.png",
+      "price": 25.2,
+      "min_level": 5
     }
   ],
   "farms": [
@@ -160,26 +210,26 @@
       "id": "f1",
       "name": "main",
       "isMain": true,
-      "level": 55,
-      "coins": 3908,
-      "maxStorage": 900,
+      "level": 59,
+      "coins": 210885,
+      "maxStorage": 1350,
       "inventory": {
-        "nail": 24,
-        "screw": 27,
-        "wood_panel": 30,
-        "bolt": 53,
-        "plank": 33,
-        "duct_tape": 83,
-        "land_deed": 18,
-        "mallet": 28,
-        "marker_stake": 8,
-        "map_piece": 21,
-        "hammer": 6,
-        "stone_block": 6,
-        "paint_bucket": 19,
-        "tar_bucket": 22,
-        "hand_drill": 8,
-        "brick": 6
+        "nail": 9,
+        "screw": 10,
+        "wood_panel": 2,
+        "bolt": 30,
+        "plank": 5,
+        "duct_tape": 5,
+        "land_deed": 5,
+        "mallet": 4,
+        "marker_stake": 2,
+        "map_piece": 25,
+        "hammer": 3,
+        "stone_block": 7,
+        "paint_bucket": 34,
+        "tar_bucket": 21,
+        "hand_drill": 11,
+        "brick": 13
       }
     },
     {
@@ -187,18 +237,18 @@
       "name": "baby2",
       "isMain": false,
       "level": 22,
-      "coins": 75485,
-      "maxStorage": 175,
+      "coins": 10437,
+      "maxStorage": 325,
       "inventory": {
-        "nail": 3,
-        "screw": 0,
-        "wood_panel": 2,
-        "bolt": 0,
-        "plank": 0,
-        "duct_tape": 0,
-        "land_deed": 0,
-        "mallet": 1,
-        "marker_stake": 1,
+        "nail": 61,
+        "screw": 51,
+        "wood_panel": 31,
+        "bolt": 3,
+        "plank": 4,
+        "duct_tape": 30,
+        "land_deed": 13,
+        "mallet": 24,
+        "marker_stake": 16,
         "map_piece": 0,
         "hammer": 0,
         "stone_block": 0,
@@ -213,15 +263,15 @@
       "name": "baby3",
       "isMain": false,
       "level": 7,
-      "coins": 71865,
-      "maxStorage": 100,
+      "coins": 15499,
+      "maxStorage": 350,
       "inventory": {
-        "nail": 11,
-        "screw": 4,
-        "wood_panel": 5,
-        "bolt": 3,
-        "plank": 1,
-        "duct_tape": 0,
+        "nail": 21,
+        "screw": 56,
+        "wood_panel": 53,
+        "bolt": 44,
+        "plank": 32,
+        "duct_tape": 2,
         "land_deed": 0,
         "mallet": 0,
         "marker_stake": 0,
@@ -239,15 +289,15 @@
       "name": "baby4",
       "isMain": false,
       "level": 7,
-      "coins": 78622,
-      "maxStorage": 125,
+      "coins": 21842,
+      "maxStorage": 325,
       "inventory": {
-        "nail": 0,
-        "screw": 2,
-        "wood_panel": 0,
-        "bolt": 0,
-        "plank": 1,
-        "duct_tape": 0,
+        "nail": 65,
+        "screw": 61,
+        "wood_panel": 57,
+        "bolt": 53,
+        "plank": 30,
+        "duct_tape": 30,
         "land_deed": 0,
         "mallet": 0,
         "marker_stake": 0,
@@ -259,15 +309,32 @@
         "hand_drill": 0,
         "brick": 0
       }
+    },
+    {
+      "id": "f_1787748648762",
+      "name": "baby5",
+      "level": 7,
+      "coins": 15580,
+      "maxStorage": 425,
+      "inventory": {
+        "nail": 0,
+        "screw": 0,
+        "wood_panel": 0,
+        "duct_tape": 0,
+        "bolt": 0,
+        "plank": 0
+      }
     }
   ],
   "needed": {
-    "Silo": 35,
-    "Barn": 35,
-    "Land": 12,
-    "Town": 11
+    "Silo": 44,
+    "Barn": 46,
+    "Land": 20,
+    "Town": 11,
+    "Tools": 100
   },
   "collapsedGroups": {
-    "Town": true
+    "Town": true,
+    "Tools": true
   }
 }

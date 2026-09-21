@@ -535,7 +535,10 @@ HTML_TEMPLATE = f"""<!DOCTYPE html>
 
     activeFarm.inventory[itemId] = (activeFarm.inventory[itemId] || 0) + qty;
 
-    if (activeFarm.isMain) {{
+    const group = appState.groups.find(g => g.id === item.group);
+    const countsTowardsLimit = group && group.countsTowardsLimit !== false;
+    
+    if (activeFarm.isMain && countsTowardsLimit) {{
       appState.dailyUsed = (appState.dailyUsed || 0) + qty;
     }}
 
@@ -799,7 +802,9 @@ HTML_TEMPLATE = f"""<!DOCTYPE html>
       let isPos1Day = false;
 
       if (isPossibleTotal) {{
-        if (totalGroupNeeded <= standardCap) {{
+        if (group.countsTowardsLimit === false) {{
+          isPos1Day = true; // Exempt groups skip the 80/89 daily check
+        }} else if (totalGroupNeeded <= standardCap) {{
           isPos1Day = true;
         }} else if (totalGroupNeeded <= maxCap) {{
           const has10Stack = hasTenStackInBabyFarm(groupItems);
@@ -824,6 +829,7 @@ HTML_TEMPLATE = f"""<!DOCTYPE html>
     const groupItems = appState.items.filter(i => i.group === group.id);
     const neededVal = appState.needed[group.id] || 0;
     const strategy = appState.transferStrategy || 'most';
+    const countsTowardsLimit = group.countsTowardsLimit !== false;
 
     let rawTransfers = [];
     let stockShortageNote = [];
@@ -901,6 +907,11 @@ HTML_TEMPLATE = f"""<!DOCTYPE html>
     let dayTransfers = [];
 
     while (chunkedQueue.length > 0) {{
+      if (!countsTowardsLimit) {{
+        dayTransfers.push(...chunkedQueue);
+        chunkedQueue = [];
+        break;
+      }}
       if (currentLimit >= 80) {{
         if (dayTransfers.length > 0) {{
           dayPlans.push({{ day: currentDay, transfers: dayTransfers, endLimit: currentLimit }});
@@ -1120,7 +1131,13 @@ HTML_TEMPLATE = f"""<!DOCTYPE html>
     sourceFarm.inventory[itemId] -= qty;
     mainFarm.inventory[itemId] = (mainFarm.inventory[itemId] || 0) + qty;
 
-    appState.dailyUsed = (appState.dailyUsed || 0) + qty;
+    const item = appState.items.find(i => i.id === itemId);
+    const group = item ? appState.groups.find(g => g.id === item.group) : null;
+    const countsTowardsLimit = group && group.countsTowardsLimit !== false;
+    
+    if (countsTowardsLimit) {{
+      appState.dailyUsed = (appState.dailyUsed || 0) + qty;
+    }}
 
     closeModal('transferModal');
     saveState();
