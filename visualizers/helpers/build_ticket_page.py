@@ -772,11 +772,11 @@ HTML_TEMPLATE = f"""<!DOCTYPE html>
                     </div>
                     <div class="input-inline">
                         <label>Base Price</label>
-                        <input type="number" step="1" max="${{item.maxBasePrice}}" value="${{item.overridePrice}}" oninput="updateItemBasePrice(${{index}}, this)">
+                        <input type="number" step="1" value="${{item.overridePrice}}" oninput="updateItemBasePrice(${{index}}, this)">
                     </div>
                     <div class="input-inline">
                         <label>Multiplier</label>
-                        <input type="number" step="0.1" min="0" max="${{item.maxMultiplier}}" value="${{item.multiplier}}" oninput="updateItemMultiplier(${{index}}, this)">
+                        <input type="number" step="0.1" min="0" value="${{item.multiplier}}" oninput="updateItemMultiplier(${{index}}, this)">
                     </div>
                     <div class="input-inline">
                         <label>Qty</label>
@@ -806,10 +806,6 @@ HTML_TEMPLATE = f"""<!DOCTYPE html>
         function updateItemBasePrice(index, inputEl) {{
             const item = activeBasket[index];
             let val = parseFloat(inputEl.value) || 0;
-            if (val > item.maxBasePrice) {{
-                val = item.maxBasePrice;
-                inputEl.value = val;
-            }}
             item.overridePrice = val;
             updateAllCalculations();
         }}
@@ -817,10 +813,6 @@ HTML_TEMPLATE = f"""<!DOCTYPE html>
         function updateItemMultiplier(index, inputEl) {{
             const item = activeBasket[index];
             let val = parseFloat(inputEl.value) || 0;
-            if (val > item.maxMultiplier) {{
-                val = item.maxMultiplier;
-                inputEl.value = val;
-            }}
             item.multiplier = val;
             updateAllCalculations();
         }}
