@@ -1,7 +1,7 @@
 Taco:
   unlock_level: 77
   time_to_make: 45
-  sell_price: 331.0  # TODO: check price
+  sell_price: 396.0
   xp: 47
   ingredients:
     Corn Bread: 1
@@ -11,7 +11,7 @@ Taco:
 Spicy Bean Taco:
   unlock_level: 77
   time_to_make: 120 # 2h
-  sell_price: 453.0  # TODO: check price
+  sell_price: 453.6
   xp: 54
   ingredients:
     Taco: 1
@@ -20,18 +20,18 @@ Spicy Bean Taco:
 Fish Taco:
   unlock_level: 79
   time_to_make: 90 # 1h30m
-  sell_price: 392.0  # TODO: check price
+  sell_price: 392.4
   xp: 47
   ingredients:
     Chili Pepper: 2
-    Corn Bread: 1
+    Corn Bread: 2
     Fish Fillet: 1
     Lemon: 1
 
 Quesadilla:
   unlock_level: 82
   time_to_make: 60 # 1h
-  sell_price: 241.0  # TODO: check price
+  sell_price: 241.2
   xp: 29
   ingredients:
     Chili Pepper: 2
@@ -41,7 +41,7 @@ Quesadilla:
 Nachos:
   unlock_level: 87
   time_to_make: 75 # 1h15m
-  sell_price: 432.0  # TODO: check price
+  sell_price: 432.0
   xp: 52
   ingredients:
     Corn: 4

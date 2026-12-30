@@ -3,7 +3,7 @@
 Sushi Roll:
   unlock_level: 56
   time_to_make: 60 # 1h
-  sell_price: 489.0  # TODO: check price
+  sell_price: 489.6
   xp: 58
   ingredients:
     Fish Fillet: 1
@@ -13,7 +13,7 @@ Sushi Roll:
 Lobster Sushi:
   unlock_level: 59
   time_to_make: 60 # 1h
-  sell_price: 637.0  # TODO: check price
+  sell_price: 637.2
   xp: 76
   ingredients:
     Lobster Tail: 1
@@ -23,7 +23,7 @@ Lobster Sushi:
 Egg Sushi:
   unlock_level: 63
   time_to_make: 120 # 2h
-  sell_price: 550.0  # TODO: check price
+  sell_price: 550.8
   xp: 66
   ingredients:
     Brown Sugar: 1
@@ -34,7 +34,7 @@ Egg Sushi:
 Big Sushi Roll:
   unlock_level: 76
   time_to_make: 90 # 1h30m
-  sell_price: 648.0  # TODO: check price
+  sell_price: 648.0
   xp: 77
   ingredients:
     Fish Fillet: 1
@@ -45,9 +45,19 @@ Big Sushi Roll:
 Rice Ball:
   unlock_level: 110
   time_to_make: 45 # 1h30m
-  sell_price: 464.0  # TODO: check price
+  sell_price: 464.4
   xp: 55
   ingredients:
     Sesame: 1
     Rice: 20
     Plum: 1
+
+Mussel Nigiri:
+  unlock_level: 56
+  time_to_make: 90 # (1 * 60) + 30
+  sell_price: 543.6
+  xp: 65
+  ingredients:
+    Rice: 15
+    Mussel Meat: 4
+    Soy Sauce: 1

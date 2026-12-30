@@ -60,6 +60,13 @@ Honeycomb:
 Peanuts:
   unlock_level: 62
   time_to_make: 300 # approximately 5 hours but needs 300 peanut pods
-  sell_price: 234.0 # TODO: check price
+  sell_price: 234.0
   xp: 43
   pen_name: Squirrel House
+
+Mussel Meat:
+  unlock_level: 27
+  time_to_make: 360 # 6 * 60, Closed Mussels regrow on each Mussel Bed every 6 h (3 per bed), Angus shucks them (Oct 2026 update)
+  sell_price: 28.8
+  xp: 8
+  pen_name: null # Represents None in YAML (comes from Mussel Beds at the Fishing Lake)

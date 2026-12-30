@@ -68,7 +68,7 @@ Fish And Chips:
   unlock_level: 41
   time_to_make: 90 # 1h30
   sell_price: 244.8
-  xp: 26
+  xp: 29
   ingredients:
     Fish Fillet: 2
     Potato: 3
@@ -86,7 +86,7 @@ Lobster Skewer:
 Garlic Bread:
   unlock_level: 60
   time_to_make: 15
-  sell_price: 198.0 # TODO: check price
+  sell_price: 198.0
   xp: 24
   ingredients:
     Bread: 2
@@ -96,7 +96,7 @@ Garlic Bread:
 Grilled Asparagus:
   unlock_level: 67
   time_to_make: 75 # 1h15
-  sell_price: 486.0 # TODO: check price
+  sell_price: 486.0
   xp: 58
   ingredients:
     Asparagus: 5
@@ -115,7 +115,7 @@ Grilled Onion:
 Winter Veggies:
   unlock_level: 72
   time_to_make: 25
-  sell_price: 198.0 # TODO: check price
+  sell_price: 198.0
   xp: 24
   ingredients:
     Beetroot: 2
@@ -126,7 +126,7 @@ Winter Veggies:
 Stuffed Peppers:
   unlock_level: 80
   time_to_make: 20
-  sell_price: 352.0 # TODO: check price
+  sell_price: 352.8
   xp: 42
   ingredients:
     Bell Pepper: 3
@@ -137,7 +137,7 @@ Stuffed Peppers:
 Grilled Eggplant:
   unlock_level: 90
   time_to_make: 40
-  sell_price: 324.0 # TODO: check price
+  sell_price: 324.0
   xp: 39
   ingredients:
     Eggplant: 3
@@ -146,7 +146,7 @@ Grilled Eggplant:
 Banana Pancakes:
   unlock_level: 94
   time_to_make: 60 # 1h
-  sell_price: 352.0 # TODO: check price
+  sell_price: 352.8
   xp: 42
   ingredients:
     Banana: 1
@@ -162,5 +162,25 @@ Fish Skewer:
   ingredients:
     Fish Fillet: 1
     Mushroom: 3
-    Garlic: 1
+    Ginger: 1
     Sesame: 2
+
+Steamed Mussels:
+  unlock_level: 27
+  time_to_make: 15
+  sell_price: 284.4
+  xp: 34
+  ingredients:
+    Mussel Meat: 4
+    Butter: 2
+
+Grilled Mussels:
+  unlock_level: 32
+  time_to_make: 80 # (1 * 60) + 20
+  sell_price: 370.8
+  xp: 44
+  ingredients:
+    Mussel Meat: 3
+    Butter: 1
+    Chili Pepper: 3
+    Corn Bread: 1

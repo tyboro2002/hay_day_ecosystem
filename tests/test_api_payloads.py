@@ -22,6 +22,8 @@ ALLOWED_EMPTY_FIELDS = {
     ("diamond", "sell_price"),
     ("meat_bucket", "feeds_animal"),
     ("fish_fillet", "produced_by_animal"),
+    ("mussel_meat", "collected_from"),
+    ("mussel_meat", "produced_by_animal"),
     ("lobster_pool", "mastery"),
     ("duck_salon", "mastery"),
     ("bee", "required_food"),
