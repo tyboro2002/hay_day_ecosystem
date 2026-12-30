@@ -1,12 +1,12 @@
 Lobster Soup:
   unlock_level: 46
   time_to_make: 150 # 2h30
-  sell_price: 612.0 # TODO: check price
+  sell_price: 612.0
   xp: 73
   ingredients:
     Chili Pepper: 2
-    Lobster Tail: 1
     Cream: 1
+    Lobster Tail: 2
     Tomato: 1
 
 Lamb Soup:
@@ -44,7 +44,7 @@ Pumpkin Soup:
 Asparagus Soup:
   unlock_level: 51
   time_to_make: 60 # 1h
-  sell_price: 255.0 # TODO: check price
+  sell_price: 255.6
   xp: 30
   ingredients:
     Asparagus: 3
@@ -53,7 +53,7 @@ Asparagus Soup:
 Fish Soup:
   unlock_level: 53
   time_to_make: 180 # 3h
-  sell_price: 298.0  # TODO: check price
+  sell_price: 298.8
   xp: 35
   ingredients:
     Carrot: 1
@@ -64,7 +64,7 @@ Fish Soup:
 Cabbage Soup:
   unlock_level: 65
   time_to_make: 90 # 1h30
-  sell_price: 270.0  # TODO: check price
+  sell_price: 270.0
   xp: 32
   ingredients:
     Cabbage: 3
@@ -75,7 +75,7 @@ Cabbage Soup:
 Onion Soup:
   unlock_level: 72
   time_to_make: 150 # 2h30m
-  sell_price: 327.0  # TODO: check price
+  sell_price: 327.6
   xp: 39
   ingredients:
     Bread: 2
@@ -85,7 +85,7 @@ Onion Soup:
 Noodle Soup:
   unlock_level: 73
   time_to_make: 120 # 2h
-  sell_price: 432.0  # TODO: check price
+  sell_price: 432.0
   xp: 52
   ingredients:
     Carrot: 2
@@ -96,7 +96,7 @@ Noodle Soup:
 Potato Soup:
   unlock_level: 78
   time_to_make: 150 # 2h30m
-  sell_price: 255.0  # TODO: check price
+  sell_price: 255.6
   xp: 31
   ingredients:
     Potato: 3
@@ -106,7 +106,7 @@ Potato Soup:
 Bell Pepper Soup:
   unlock_level: 81
   time_to_make: 60 # 1h
-  sell_price: 439.0  # TODO: check price
+  sell_price: 439.2
   xp: 52
   ingredients:
     Bread: 1
@@ -117,7 +117,7 @@ Bell Pepper Soup:
 Broccoli Soup:
   unlock_level: 87
   time_to_make: 90 # 1h30m
-  sell_price: 237.0  # TODO: check price
+  sell_price: 237.6
   xp: 28
   ingredients:
     Broccoli: 3
@@ -133,3 +133,14 @@ Mushroom Soup:
     Mushroom: 3
     Onion: 2
     Milk: 1
+
+Mussel Chowder:
+  unlock_level: 47
+  time_to_make: 180 # 3 * 60
+  sell_price: 626.4
+  xp: 75
+  ingredients:
+    Mussel Meat: 4
+    Bacon: 3
+    Milk: 1
+    Baked Potato: 1

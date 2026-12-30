@@ -43,9 +43,9 @@ Blackberry Muffin:
   sell_price: 226.8
   xp: 27
   ingredients:
-    Wheat: 2
-    Egg: 2
     Blackberry: 2
+    Egg: 2
+    Wheat: 1
 
 Pizza:
   unlock_level: 33
@@ -103,7 +103,7 @@ Frutti Di Mare Pizza:
 Gingerbread Cookie:
   unlock_level: 86
   time_to_make: 30
-  sell_price: 273.0  # TODO: check price
+  sell_price: 273.6
   xp: 33
   ingredients:
     Wheat: 5
@@ -114,7 +114,7 @@ Gingerbread Cookie:
 Banana Bread:
   unlock_level: 91
   time_to_make: 30
-  sell_price: 424.0  # TODO: check price
+  sell_price: 424.8
   xp: 50
   ingredients:
     Banana: 3
@@ -125,8 +125,8 @@ Banana Bread:
 Macaroon:
   unlock_level: 101
   time_to_make: 30
-  sell_price: 421.0  # TODO: check price
-  xp: 30
+  sell_price: 421.2
+  xp: 50
   ingredients:
     Cacao: 1
     Coconut: 2
@@ -135,7 +135,7 @@ Macaroon:
 Pineapple Coconut Bars:
   unlock_level: 120
   time_to_make: 40
-  sell_price: 284.0  # TODO: check price
+  sell_price: 284.4
   xp: 34
   ingredients:
     Coconut: 1

@@ -1,7 +1,7 @@
 Gnocchi:
   unlock_level: 72
   time_to_make: 80 # 1h20m
-  sell_price: 475.0  # TODO: check price
+  sell_price: 475.2
   xp: 57
   ingredients:
     Potato: 4
@@ -12,7 +12,7 @@ Gnocchi:
 Veggie Lasagna:
   unlock_level: 74
   time_to_make: 100 # 1h40m
-  sell_price: 532.0  # TODO: check price
+  sell_price: 532.8
   xp: 63
   ingredients:
     Carrot: 1
@@ -23,7 +23,7 @@ Veggie Lasagna:
 Lobster Pasta:
   unlock_level: 79
   time_to_make: 120 # 2h
-  sell_price: 637.0  # TODO: check price
+  sell_price: 637.2
   xp: 76
   ingredients:
     Lobster Tail: 1
@@ -34,7 +34,7 @@ Lobster Pasta:
 Pasta Carbonara:
   unlock_level: 83
   time_to_make: 150 # 2h30m
-  sell_price: 410.0  # TODO: check price
+  sell_price: 410.4
   xp: 49
   ingredients:
     Fresh Pasta: 3
@@ -45,7 +45,7 @@ Pasta Carbonara:
 Broccoli Pasta:
   unlock_level: 83
   time_to_make: 60 # 1h
-  sell_price: 345.0  # TODO: check price
+  sell_price: 345.6
   xp: 41
   ingredients:
     Broccoli: 3
@@ -55,7 +55,7 @@ Broccoli Pasta:
 Spicy Pasta:
   unlock_level: 87
   time_to_make: 90 # 1h30m
-  sell_price: 576.0  # TODO: check price
+  sell_price: 576.0
   xp: 69
   ingredients:
     Fresh Pasta: 3
@@ -73,4 +73,13 @@ Mushroom Pasta:
     Fresh Pasta: 3
     Goat Milk: 1
 
-
+Mussel Linguine:
+  unlock_level: 73
+  time_to_make: 90 # (1 * 60) + 30
+  sell_price: 583.2
+  xp: 69
+  ingredients:
+    Fresh Pasta: 3
+    Mussel Meat: 4
+    Garlic: 3
+    Olive Oil: 1

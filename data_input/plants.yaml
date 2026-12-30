@@ -20,19 +20,19 @@ Cherry:
   struct_name: Cherry Tree
 
 Blackberry:
-  time_to_make: 2040 # (1 * 24 * 60) + (8 * 60)
+  time_to_make: 1920 # (1 * 24 * 60) + (8 * 60)
   sell_price: 82.8
   xp: 16
   struct_name: Blackberry Bush
 
 Blueberry:
-  time_to_make: 2160 # (1 * 24 * 60) + (10 * 60)
+  time_to_make: 2040 # (1 * 24 * 60) + (10 * 60)
   sell_price: 82.8
   xp: 16
   struct_name: Blueberry Bush
 
 Cacao:
-  time_to_make: 2160 # (1 * 24 * 60) + (10 * 60)
+  time_to_make: 2100 # (1 * 24 * 60) + (11 * 60)
   sell_price: 86.4
   xp: 16
   struct_name: Cacao Tree
@@ -45,60 +45,60 @@ Coffee Bean:
 
 Olive:
   time_to_make: 1440 # 1d
-  sell_price: 82.0 # TODO: check price
+  sell_price: 82.8
   xp: 17
   struct_name: Olive Tree
 
 Lemon:
   time_to_make: 1740 # 1d5h
-  sell_price: 66.0 # TODO: check price
+  sell_price: 93.6
   xp: 18
   struct_name: Lemon Tree
 
 Orange:
   time_to_make: 1860 # 1d7h
-  sell_price: 97.0 # TODO: check price
+  sell_price: 97.2
   xp: 19
   struct_name: Orange Tree
 
 Peach:
   time_to_make: 1800 # 1d6h
-  sell_price: 100.0 # TODO: check price
+  sell_price: 100.8
   xp: 20
   struct_name: Peach Tree
 
 Banana:
   time_to_make: 1620 # 1d3h
-  sell_price: 104.0 # TODO: check price
+  sell_price: 104.4
   xp: 20
   struct_name: Banana Tree
 
 Plum:
   time_to_make: 1500 # 1d1h
-  sell_price: 82.0 # TODO: check price
+  sell_price: 82.8
   xp: 16
   struct_name: Plum Tree
 
 Mango:
   time_to_make: 1920 # 1d8h
-  sell_price: 100.0 # TODO: check price
+  sell_price: 100.8
   xp: 20
   struct_name: Mango Tree
 
 Coconut:
   time_to_make: 2160 # 1d12h
-  sell_price: 108.0 # TODO: check price
+  sell_price: 108.0
   xp: 21
   struct_name: Coconut Tree
 
 Guava:
   time_to_make: 2040 # 1d10h
-  sell_price: 111.0 # TODO: check price
+  sell_price: 111.6
   xp: 22
   struct_name: Guava Tree
 
 Pomegranate:
   time_to_make: 1620 # 1d3h
-  sell_price: 111.0 # TODO: check price
+  sell_price: 111.6
   xp: 22
   struct_name: Pomegranate Tree
