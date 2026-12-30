@@ -8,11 +8,11 @@
   "xp": 27,
   "ingredients": [
     {
-      "id": "wheat",
-      "name": "Wheat",
+      "id": "blackberry",
+      "name": "Blackberry",
       "quantity": 2,
       "links": {
-        "detail": "/hay_day_ecosystem/api/v2/crops/wheat.json"
+        "detail": "/hay_day_ecosystem/api/v2/plants/blackberry.json"
       }
     },
     {
@@ -24,11 +24,11 @@
       }
     },
     {
-      "id": "blackberry",
-      "name": "Blackberry",
-      "quantity": 2,
+      "id": "wheat",
+      "name": "Wheat",
+      "quantity": 1,
       "links": {
-        "detail": "/hay_day_ecosystem/api/v2/plants/blackberry.json"
+        "detail": "/hay_day_ecosystem/api/v2/crops/wheat.json"
       }
     }
   ],

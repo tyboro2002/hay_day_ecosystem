@@ -1,5 +1,5 @@
 {
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "id": "mine",
@@ -15,6 +15,14 @@
       "links": {
         "detail": "/hay_day_ecosystem/api/v2/special_structures/fishing_lake.json",
         "image": "/hay_day_ecosystem/assets/special_structures/fishing_lake.png"
+      }
+    },
+    {
+      "id": "mussel_bed",
+      "name": "Mussel Bed",
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/special_structures/mussel_bed.json",
+        "image": "/hay_day_ecosystem/assets/special_structures/mussel_bed.png"
       }
     }
   ],

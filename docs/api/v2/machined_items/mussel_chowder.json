@@ -1,0 +1,49 @@
+{
+  "id": "mussel_chowder",
+  "name": "Mussel Chowder",
+  "produced_by": "/hay_day_ecosystem/api/v2/machines/soup_kitchen.json",
+  "unlock_level": 47,
+  "time_to_make": 180,
+  "sell_price": 626.4,
+  "xp": 75,
+  "ingredients": [
+    {
+      "id": "mussel_meat",
+      "name": "Mussel Meat",
+      "quantity": 4,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/animal_items/mussel_meat.json"
+      }
+    },
+    {
+      "id": "bacon",
+      "name": "Bacon",
+      "quantity": 3,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/animal_items/bacon.json"
+      }
+    },
+    {
+      "id": "milk",
+      "name": "Milk",
+      "quantity": 1,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/animal_items/milk.json"
+      }
+    },
+    {
+      "id": "baked_potato",
+      "name": "Baked Potato",
+      "quantity": 1,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/machined_items/baked_potato.json"
+      }
+    }
+  ],
+  "links": {
+    "self": "/hay_day_ecosystem/api/v2/machined_items/mussel_chowder.json",
+    "collection": "/hay_day_ecosystem/api/v2/machined_items/index.json",
+    "image": "/hay_day_ecosystem/assets/items/mussel_chowder.png",
+    "html_details": "/hay_day_ecosystem/details/details_mussel_chowder.html"
+  }
+}

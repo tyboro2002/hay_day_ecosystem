@@ -1,5 +1,5 @@
 {
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "egg",
@@ -81,6 +81,15 @@
         "image": "/hay_day_ecosystem/assets/items/peanuts.png"
       },
       "sell_price": 234.0
+    },
+    {
+      "id": "mussel_meat",
+      "name": "Mussel Meat",
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/animal_items/mussel_meat.json",
+        "image": "/hay_day_ecosystem/assets/items/mussel_meat.png"
+      },
+      "sell_price": 28.8
     }
   ],
   "links": {

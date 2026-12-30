@@ -80,6 +80,8 @@ def generate_interactive_farm_graph(output_filename=f"{outp}/{outp_file}"):
             prods = [item for item_name, item in ITEMS.items() if item_name in ["Silver Ore", "Gold Ore", "Platinum Ore", "Iron Ore", "Coal"]]
         elif name == "Fishing Lake":
             prods = [item for item_name, item in ITEMS.items() if item_name == "Fish Fillet"]
+        elif name == "Mussel Bed":
+            prods = [ITEMS["Mussel Meat"]]
         generate_detail_page_special_structure(name, prods, spec_obj)
 
     for obj in INFRASTRUCTURE["fields"].keys():
@@ -133,6 +135,8 @@ def generate_interactive_farm_graph(output_filename=f"{outp}/{outp_file}"):
             net.add_edge("Mine", name, color="dimgray", label="excavated in")
         elif name == "Fish Fillet":
             net.add_edge("Fishing Lake", name, color="dimgray", label="fished in")
+        elif name == "Mussel Meat":
+            net.add_edge("Mussel Bed", name, color="dimgray", label="harvested from")
 
     # Connect ingredients
     for name, item_obj in ITEMS.items():
@@ -404,6 +408,10 @@ def generate_detail_page_item(name, item_obj, filename):
             producer_name = "Fishing Lake"
             producer_folder = "special_structures"
             producer_unlock_lvl = 1
+        elif name == "Mussel Meat":
+            producer_name = "Mussel Bed"
+            producer_folder = "special_structures"
+            producer_unlock_lvl = 27
 
     producer_html = ""
     if producer_name and producer_folder:

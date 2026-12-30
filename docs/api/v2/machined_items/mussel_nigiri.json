@@ -1,0 +1,41 @@
+{
+  "id": "mussel_nigiri",
+  "name": "Mussel Nigiri",
+  "produced_by": "/hay_day_ecosystem/api/v2/machines/sushi_bar.json",
+  "unlock_level": 56,
+  "time_to_make": 90,
+  "sell_price": 543.6,
+  "xp": 65,
+  "ingredients": [
+    {
+      "id": "rice",
+      "name": "Rice",
+      "quantity": 15,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/crops/rice.json"
+      }
+    },
+    {
+      "id": "mussel_meat",
+      "name": "Mussel Meat",
+      "quantity": 4,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/animal_items/mussel_meat.json"
+      }
+    },
+    {
+      "id": "soy_sauce",
+      "name": "Soy Sauce",
+      "quantity": 1,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/machined_items/soy_sauce.json"
+      }
+    }
+  ],
+  "links": {
+    "self": "/hay_day_ecosystem/api/v2/machined_items/mussel_nigiri.json",
+    "collection": "/hay_day_ecosystem/api/v2/machined_items/index.json",
+    "image": "/hay_day_ecosystem/assets/items/mussel_nigiri.png",
+    "html_details": "/hay_day_ecosystem/details/details_mussel_nigiri.html"
+  }
+}

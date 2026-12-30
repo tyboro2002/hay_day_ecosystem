@@ -5,7 +5,7 @@ from models import AnimalPen
 DATA_DIR = os.path.join(os.path.dirname(__file__), '..', 'data_input')
 
 def load_pens_yaml(filepath):
-    with open(filepath, 'r') as f:
+    with open(filepath, 'r', encoding='utf-8') as f:
         raw_data = yaml.safe_load(f)
 
     pens = {}

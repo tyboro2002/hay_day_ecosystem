@@ -103,6 +103,8 @@ def generate_complete_farm_graph(output_filename="visualisation_outputs/hayday_c
 
         elif name == "Fish Fillet":
             dot.edge("Fishing Lake", name, color="dimgray", penwidth="1.5")
+        elif name == "Mussel Meat":
+            dot.edge("Mussel Bed", name, color="dimgray", penwidth="1.5")
 
         # --- RECIPE INGREDIENT LINKS ---
         if hasattr(item_obj, 'ingredients') and item_obj.ingredients:

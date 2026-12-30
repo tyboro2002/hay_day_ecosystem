@@ -5,7 +5,7 @@ from models import Field
 DATA_DIR = os.path.join(os.path.dirname(__file__), '..', 'data_input')
 
 def load_fields_yaml(filepath):
-    with open(filepath, 'r') as f:
+    with open(filepath, 'r', encoding='utf-8') as f:
         raw_data = yaml.safe_load(f)
 
     # Extract the data and initialize the Field object

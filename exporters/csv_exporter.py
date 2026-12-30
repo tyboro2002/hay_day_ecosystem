@@ -47,6 +47,8 @@ def export_raw_structures():
                         products = [n for n in ITEMS.keys() if "Ore" in n or n == "Coal"]
                     elif struct_name == "Fishing Lake":
                         products = ["Fish Filet"]
+                    elif struct_name == "Mussel Bed":
+                        products = ["Mussel Meat"]
 
                 products_str = ", ".join(products) if products else "None"
 
@@ -96,6 +98,8 @@ def export_raw_structures():
                 source_machine = item_obj.pen.name
             elif class_type == "SpecialItem" and ("Ore" in name or name == "Coal"):
                 source_machine = "Mine"
+            elif name == "Mussel Meat":
+                source_machine = "Mussel Bed"
             elif name in ["Fish Filet", "Fish Fillet"]:
                 source_machine = "Fishing Lake"
 

@@ -6,7 +6,7 @@ from .fields_data import FARM_FIELDS
 DATA_DIR = os.path.join(os.path.dirname(__file__), '..', 'data_input')
 
 def load_crops_yaml(filepath):
-    with open(filepath, 'r') as f:
+    with open(filepath, 'r', encoding='utf-8') as f:
         # safe_load is now all you need
         data = yaml.safe_load(f)
 

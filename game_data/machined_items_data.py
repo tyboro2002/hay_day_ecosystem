@@ -17,7 +17,7 @@ def load_machined_items_reverse():
 
         # Check if the file exists for this machine
         if os.path.exists(filepath):
-            with open(filepath, 'r') as f:
+            with open(filepath, 'r', encoding='utf-8') as f:
                 items_data = yaml.safe_load(f)
 
             if items_data:

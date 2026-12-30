@@ -1,0 +1,49 @@
+{
+  "id": "mussel_linguine",
+  "name": "Mussel Linguine",
+  "produced_by": "/hay_day_ecosystem/api/v2/machines/pasta_kitchen.json",
+  "unlock_level": 73,
+  "time_to_make": 90,
+  "sell_price": 583.2,
+  "xp": 69,
+  "ingredients": [
+    {
+      "id": "fresh_pasta",
+      "name": "Fresh Pasta",
+      "quantity": 3,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/machined_items/fresh_pasta.json"
+      }
+    },
+    {
+      "id": "mussel_meat",
+      "name": "Mussel Meat",
+      "quantity": 4,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/animal_items/mussel_meat.json"
+      }
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "quantity": 3,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/crops/garlic.json"
+      }
+    },
+    {
+      "id": "olive_oil",
+      "name": "Olive Oil",
+      "quantity": 1,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/machined_items/olive_oil.json"
+      }
+    }
+  ],
+  "links": {
+    "self": "/hay_day_ecosystem/api/v2/machined_items/mussel_linguine.json",
+    "collection": "/hay_day_ecosystem/api/v2/machined_items/index.json",
+    "image": "/hay_day_ecosystem/assets/items/mussel_linguine.png",
+    "html_details": "/hay_day_ecosystem/details/details_mussel_linguine.html"
+  }
+}

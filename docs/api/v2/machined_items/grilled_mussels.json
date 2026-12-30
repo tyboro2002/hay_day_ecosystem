@@ -1,0 +1,49 @@
+{
+  "id": "grilled_mussels",
+  "name": "Grilled Mussels",
+  "produced_by": "/hay_day_ecosystem/api/v2/machines/bbq_grill.json",
+  "unlock_level": 32,
+  "time_to_make": 80,
+  "sell_price": 370.8,
+  "xp": 44,
+  "ingredients": [
+    {
+      "id": "mussel_meat",
+      "name": "Mussel Meat",
+      "quantity": 3,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/animal_items/mussel_meat.json"
+      }
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "quantity": 1,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/machined_items/butter.json"
+      }
+    },
+    {
+      "id": "chili_pepper",
+      "name": "Chili Pepper",
+      "quantity": 3,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/crops/chili_pepper.json"
+      }
+    },
+    {
+      "id": "corn_bread",
+      "name": "Corn Bread",
+      "quantity": 1,
+      "links": {
+        "detail": "/hay_day_ecosystem/api/v2/machined_items/corn_bread.json"
+      }
+    }
+  ],
+  "links": {
+    "self": "/hay_day_ecosystem/api/v2/machined_items/grilled_mussels.json",
+    "collection": "/hay_day_ecosystem/api/v2/machined_items/index.json",
+    "image": "/hay_day_ecosystem/assets/items/grilled_mussels.png",
+    "html_details": "/hay_day_ecosystem/details/details_grilled_mussels.html"
+  }
+}
